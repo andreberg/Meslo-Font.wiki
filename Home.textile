@@ -1,1 +1,21 @@
-Welcome to the Meslo-Font wiki!
+h1. Menlo/Meslo Compared
+
+Source code view in Xcode:
+
+_Apple's Menlo-Regular_
+
+!http://www.bergmedia.de/remote/MesloFont/Menlo-Source-Code-cropped.png!
+
+_Meslo-Regular_
+
+!http://www.bergmedia.de/remote/MesloFont/Meslo-Source-Code-cropped.png!
+
+Terminal (default style):
+
+_Apple's Menlo-Regular_
+
+!http://www.bergmedia.de/remote/MesloFont/Menlo-Terminal-cropped.png!
+
+_Meslo-Regular_
+
+!http://www.bergmedia.de/remote/MesloFont/Meslo-Terminal-cropped.png!
