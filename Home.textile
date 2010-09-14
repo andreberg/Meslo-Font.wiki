@@ -1,14 +1,8 @@
-h1. Menlo/Meslo Compared
+h1. Menlo/Meslo LG Compared
 
-Source code view in Xcode:
+Xcode Editor View:
 
-_Apple's Menlo-Regular_
-
-!http://www.bergmedia.de/remote/MesloFont/Menlo-Source-Code-cropped.png!
-
-_Meslo-Regular_
-
-!http://www.bergmedia.de/remote/MesloFont/Meslo-Source-Code-cropped.png!
+!http://www.bergmedia.de/remote/MesloFont/Menlo-Meslo-LG-Comparison.png!
 
 Terminal (default style):
 
