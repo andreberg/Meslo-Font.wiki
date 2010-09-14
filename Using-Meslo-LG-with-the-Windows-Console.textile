@@ -1,0 +1,42 @@
+%{color:crimson}Disclaimer: The information presented in this Wiki article is provided "as-is". 
+By using this information you acknowledge that any use happens solely at 
+your own risk. Please do not use this information if you do not know your 
+way around the Windows Registry. You can seriously damage your Windows 
+system if you change the wrong keys!%
+
+If you want to use Meslo LG fonts with the Windows console (cmd.exe) 
+you will have to follow a specific procedure to set a registry value 
+that allows Meslo LG to appear in the Font Settings section of a 
+console window's Properties dialog. 
+
+Microsoft has an "article":http://support.microsoft.com/default.aspx?scid=kb;EN-US;Q247815 about it in it's knowledge base. 
+
+I recommend that you follow the instructions outlined in that article, 
+but here's a quick overview of what to do (in case the web page becomes 
+unavailable in the future):
+
+_Requirements:_ 
+You need a TrueType font which classifies itself as modern.  
+As required by that article I have set the MS font identification bit to 
+@FF_MODERN@ for all Meslo LG variants.
+
+_Procedure:_
+Using regedit.exe go to the following registry key 
+
+@HKLM\Software\Microsoft\WindowsNT\CurrentVersion\Console\TrueTypeFont@
+
+Add a @REG_SZ@ entry with the following contents:
+
+Name = "00"
+Value = "Meslo LG M"
+
+_the double quotes should not to be entered — they are just for clarification_
+
+Actually, the exact font name to enter for the Value still needs to be determined.
+It could be *Meslo LG M*, *MesloLGM*, *Meslo-LGM*, *Meslo-LG-M* or even just *Meslo*.
+
+After you're finished making the Registry changes you need to log out and back in.
+
+Then fire up a console window (cmd.exe) and right-click in the title bar. From the 
+context menu choose Properties. In the dialog that opens find the font settings tab 
+and change the raster font to Meslo LG 11pt.
