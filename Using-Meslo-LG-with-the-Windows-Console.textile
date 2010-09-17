@@ -1,8 +1,8 @@
-%{color:crimson}Disclaimer: The information presented in this Wiki article is provided "as-is". 
+*%{color:crimson}Disclaimer: The information presented in this Wiki article is provided "as-is". 
 By using this information you acknowledge that any use happens solely at 
 your own risk. Please do not use this information if you do not know your 
 way around the Windows Registry. You can seriously damage your Windows 
-system if you change the wrong keys!%
+system if you change the wrong keys!%*
 
 If you want to use Meslo LG fonts with the Windows console (cmd.exe) 
 you will have to follow a specific procedure to set a registry value 
