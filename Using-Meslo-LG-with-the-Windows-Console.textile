@@ -33,7 +33,7 @@ Value = "Meslo LG M"
 _the double quotes should not to be entered — they are just for clarification_
 
 Actually, the exact font name to enter for the Value still needs to be determined.
-It could be *Meslo LG M*, *MesloLGM*, *Meslo-LGM*, *Meslo-LG-M* or even just *Meslo*.
+It could be *Meslo LG M*, *MesloLGM* or *Meslo-LGM* (in order of probability).
 
 After you're finished making the Registry changes you need to log out and back in.
 
