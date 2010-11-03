@@ -1,4 +1,6 @@
-# Introduction
+# Frequently Answered Questions
+
+## Introduction
 
 Within this FAQ section I want to try and address some of the questions that I have come across or that have otherwise reached me.
 
