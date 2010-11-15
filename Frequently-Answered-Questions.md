@@ -26,6 +26,6 @@ A: As for ... I don't know (yet). You may have to try it out. I do know however 
 To conclude here's a small non-exhaustive list of applications that I have used Meslo with:
 
 * Mac: every application that uses Fonts in a way or another worked for me.
-* Windows: Visual Studio Express 2008, Wordpad, Notepad, EditPlus 3, Python IDLE 2.7.
+* Windows: Visual C# Express 2010, Visual Studio Express 2008, Wordpad, Notepad, EditPlus 3, Python IDLE 2.7.
 
 
