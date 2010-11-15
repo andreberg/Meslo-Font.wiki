@@ -1,6 +1,10 @@
 Here's a few examples of Meslo LG on Windows Vista Professional (SP1).
 Feel free to message me other examples if you'd like and I'll add them here.
 
+<strong><i>Note: The third screenshot (titled "Meslo LG S DZ 8pt") shows Consolas. 
+This is an error. 
+The line gap height, however, is roughly equal to the real Meslo LG S variant.
+Sorry about the confusion.</i></strong>
 
 h2. Visual C# 2010 Express
 
@@ -11,3 +15,4 @@ h3. LG Variants
 h3. Slashed vs. Dotted Zero
 
 !http://www.bergmedia.de/remote/MesloFont/Meslo-LG-SZ-DZ-Comparison-Win-VSCSharp-2010-FontSelectWidget.png!
+
