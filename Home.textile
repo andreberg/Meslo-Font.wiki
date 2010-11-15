@@ -1,4 +1,4 @@
-h1. Menlo/Meslo LG Compared
+h1. Menlo/Meslo LG Compared (Mac OS X)
 
 Xcode Editor View:
 
