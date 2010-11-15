@@ -1,0 +1,9 @@
+h2. Visual C# 2010 Express
+
+h3. LG Variants
+
+!http://www.bergmedia.de/remote/MesloFont/Meslo-LG-Win-VSCSharp-2010-Screenshots.png!
+
+h3. Slashed vs. Dotted Zero
+
+!http://www.bergmedia.de/remote/MesloFont/Meslo-LG-SZ-DZ-Comparison-Win-VSCSharp-2010-FontSelectWidget.png!
