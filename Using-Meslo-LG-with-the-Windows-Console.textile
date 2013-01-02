@@ -50,5 +50,5 @@ context menu choose Properties. In the dialog that opens find the font settings 
 and change the raster font to Meslo LG 11pt.
 
 NOTE: on my Windows 7 system I actually didn't need to log out, I just needed to  
-spawn an new cmd window by closing all instances. Also the target font size is usually  
+spawn a new cmd window by closing all instances. Also the target font size is usually  
 higher on later systems. I am using 14 pt or 16 pt now.
