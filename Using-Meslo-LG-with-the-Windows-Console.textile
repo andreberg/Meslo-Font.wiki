@@ -32,8 +32,16 @@ Value = "Meslo LG M"
 
 _the double quotes should not to be entered — they are just for clarification_
 
-Actually, the exact font name to enter for the Value still needs to be determined.
-It could be *Meslo LG M*, *MesloLGM* or *Meslo-LGM* (in order of probability).
+NOTE: if there is already an entry for "00" you don't need to change it. Simply  
+use "000" instead. You can also add multiple Meslo LG variants that way, e.g.  
+"000" => Meslo LG M
+"0000" => Meslo LG S
+...
+
+Actually, the exact font name to enter for the Value needs to be determined based   
+on the version of Windows you are on.
+
+It could be *Meslo LG M*, *MesloLGM* or *MesloLGM-Regular* (in order of probability).
 
 After you're finished making the Registry changes you need to log out and back in.
 
