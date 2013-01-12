@@ -41,7 +41,12 @@ use "000" instead. You can also add multiple Meslo LG variants that way, e.g.
 Actually, the exact font name to enter for the Value needs to be determined based   
 on the version of Windows you are on.
 
-It could be *Meslo LG M*, *MesloLGM* or *MesloLGM-Regular* (in order of probability).
+It should be *Meslo LG M*, *MesloLGM* or *MesloLGM-Regular* (in order of probability).
+
+The Microsoft article linked above goes into more detail by saying that the Value has  
+to match the font name as seen at the following registry key:
+
+@HKLM\Software\Microsoft\WindowsNT\CurrentVersion\Fonts@
 
 After you're finished making the Registry changes you need to log out and back in.
 
