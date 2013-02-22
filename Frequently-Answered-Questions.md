@@ -14,12 +14,12 @@ On Windows Vista 32 and 64bit (SP1 both) I was able to use all Meslo variants wi
 
 I am still investigating the exact calculations needed to produce a Meslo LG family that will change line height similarily on Windows as it does on Mac OS X. I do have the impression though, that how applications approach font rendering on Windows varies more than it does on Mac OS X. 
 
-** Q: On Windows Meslo appears slightly taller. Is this on purpose? **
+**Q: On Windows Meslo appears slightly taller. Is this on purpose?**
 
 A: Again, during my own testing I found that 8pt on Windows equals 11pt on the Mac. 11pt is the nominal intended size for Meslo. 
 My personal recommendation for Windows would be to use a smaller point size and to enable ClearType.
 
-** Q: Can I use Meslo with ... ? **
+**Q: Can I use Meslo with ... ?**
 
 A: As for ... I don't know (yet). You may have to try it out. I do know however that for the time being there appears to be a problem with an application called SecureCRT which does not recognise Meslo as a monospaced font. (see also: [[issue 2|https://github.com/andreberg/Meslo-Font/issues#issue/2]])
 
