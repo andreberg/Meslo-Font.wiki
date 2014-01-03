@@ -2,14 +2,14 @@ h1. Menlo/Meslo LG Compared (Mac OS X)
 
 Xcode Editor View:
 
-!http://www.bergmedia.de/remote/MesloFont/Menlo-Meslo-LG-Comparison.png!
+!http://irisvfx.com/remote/MesloFont/Menlo-Meslo-LG-Comparison.png!
 
 Terminal (default style):
 
 _Apple's Menlo-Regular_
 
-!http://www.bergmedia.de/remote/MesloFont/Menlo-Terminal-cropped.png!
+!http://irisvfx.com/remote/MesloFont/Menlo-Terminal-cropped.png!
 
 _Meslo-Regular_
 
-!http://www.bergmedia.de/remote/MesloFont/Meslo-Terminal-cropped.png!
+!http://irisvfx.com/remote/MesloFont/Meslo-Terminal-cropped.png!
