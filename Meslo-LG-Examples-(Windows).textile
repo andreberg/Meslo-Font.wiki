@@ -6,6 +6,10 @@ This is an error.
 The line gap height, however, is roughly equal to the real Meslo LG S variant.
 Sorry about the confusion.</i></strong>
 
+h2. PyCharm
+
+!http://i.imgur.com/dSw8e2W.png! 
+
 h2. Visual C# 2010 Express
 
 h3. LG Variants
