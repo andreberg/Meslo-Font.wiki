@@ -9,7 +9,7 @@ you will have to follow a specific procedure to set a registry value
 that allows Meslo LG to appear in the Font Settings section of a 
 console window's Properties dialog. 
 
-Microsoft has an "article":http://support.microsoft.com/default.aspx?scid=kb;EN-US;Q247815 about it in it's knowledge base. 
+Microsoft has an "article":https://support.microsoft.com/en-us/kb/247815 about it in it's knowledge base. 
 
 I recommend that you follow the instructions outlined in that article, 
 but here's a quick overview of what to do (in case the web page becomes 
@@ -24,6 +24,10 @@ _Procedure:_
 Using regedit.exe go to the following registry key 
 
 @HKLM\Software\Microsoft\WindowsNT\CurrentVersion\Console\TrueTypeFont@
+
+On Windows 10
+
+@HKLM\Software\Microsoft\Windows NT\CurrentVersion\Console\TrueTypeFont@
 
 Add a @REG_SZ@ entry with the following contents:
 
@@ -47,6 +51,10 @@ The Microsoft article linked above goes into more detail by saying that the Valu
 to match the font name as seen at the following registry key:
 
 @HKLM\Software\Microsoft\WindowsNT\CurrentVersion\Fonts@
+
+On Windows 10
+
+@HKLM\Software\Microsoft\Windows NT\CurrentVersion\Fonts@
 
 After you're finished making the Registry changes you need to log out and back in.
 
